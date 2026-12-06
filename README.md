@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rugged_wasp_7968), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-10-28 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-10-27 |
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-27 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-09-21 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-09-20 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-09-20 |
